@@ -1,0 +1,6 @@
+case_id,version,workflow_status,received_utc
+DEMO-01,1,open,2025-01-10T08:00:00Z
+DEMO-02,1,open,2025-01-10T08:05:00Z
+DEMO-01,3,closed,2025-01-11T09:00:00Z
+DEMO-01,2,in_review,2025-01-12T10:00:00Z
+DEMO-01,3,closed,2025-01-12T11:00:00Z
